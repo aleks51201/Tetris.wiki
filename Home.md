@@ -1,1 +1,1 @@
-![](https://ibb.co/tLZHrtV)Welcome to the Tetris wiki!
+![фвфыв](https://ibb.co/tLZHrtV) Welcome to the Tetris wiki!
